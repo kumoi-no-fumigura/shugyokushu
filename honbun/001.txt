@@ -2,9 +2,9 @@ zkt-shugyokushu-0001	1	百首和歌花十首		山高み嶺の櫻の散るとき�
 zkt-shugyokushu-0002	2			押なべて風の谷にも云なさじ心に花の散にも有る覽	
 zkt-shugyokushu-0003	3			山櫻咲きなむのちは春霞梢をよきてへだてましかば	
 zkt-shugyokushu-0004	4			盛なる花を二たび見つる哉散りしく庭とちらぬ梢と	
-zkt-shugyokushu-0005	5			○山山みみににつけてぞ惜るゝ花なき里にいざ住ひせむ	
+zkt-shugyokushu-0005	5			山櫻みるにつけてぞ惜るゝ花なき里にいざ住ひせむ	
 zkt-shugyokushu-0006	6			一人每にとひて聞かばや櫻花散るを惜まぬ心ありやと	
-zkt-shugyokushu-0007	7			三花故に故〓人に逢見てはまた來む春を契りけるかな	
+zkt-shugyokushu-0007	7			花故に故鄕人に逢見てはまた來む春を契りけるかな	
 zkt-shugyokushu-0008	8			三く春ばれれ櫻櫻すとあくがれてともの山べに日を暮す哉	
 zkt-shugyokushu-0009	9			春風を厭ふ心をひきかへてしたがふ花を今は恨みむ	
 zkt-shugyokushu-0010	10			咲き咲す散につけても苦しきは花社御代の例也けれ	
@@ -14,7 +14,7 @@ zkt-shugyokushu-0013	13			〓時時まだ里なれぬ忍び音を聞くらむ人
 zkt-shugyokushu-0014	14			なん／＼に何か語らふ時鳥もの忘れたき夜はの一聲	
 zkt-shugyokushu-0015	15			〓郭公一聲にこそ尋ねつれ名殘なしとて何かうらみむ	
 zkt-shugyokushu-0016	16			でふり積る雪とや見まし卯花を山郭公來鳴かざりせば	
-zkt-shugyokushu-0017	17			山山に家居しすれば郭公待つも待ぬも同じ音ぞ聞く	
+zkt-shugyokushu-0017	17			山里に家居しすれば郭公待つも待ぬも同じ音ぞ聞く	
 zkt-shugyokushu-0018	18			郭公は橋橋になく聲は思ひなしにやなつかしきかな	
 zkt-shugyokushu-0019	19			五五雨雨の〓しなければ郭公笠とり山をさして鳴く也	
 zkt-shugyokushu-0020	20			諸共に語らひおきて郭公死出の山路の知べにもせむ	
