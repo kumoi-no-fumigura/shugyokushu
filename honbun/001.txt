@@ -21,13 +21,13 @@ zkt-shugyokushu-0020	20			諸共に語らひおきて郭公死出の山路の知
 zkt-shugyokushu-0021	21	月十首		大大川川むむ月影のいるを見て小倉山とや云初めけむ	
 zkt-shugyokushu-0022	22			かこやの池に映れる月の光あれば蘆の下葉の露も隠れず	
 zkt-shugyokushu-0023	23			中々にいたくなさえそ秋の月見れば涙に曇る由なし	
-zkt-shugyokushu-0024	24			山山のはを何か厭はむ〓見潟浪間に月は入りける物を	
+zkt-shugyokushu-0024	24			山山のはを何か厭はむ淸見潟浪間に月は入りける物を	
 zkt-shugyokushu-0025	25			0何となく物ぞ悲しき詠むればあな味氣なの月の光や	
 zkt-shugyokushu-0026	26			一山里に我は年頃住みぬればさし入る月の主がほなる	
 zkt-shugyokushu-0027	27			中々にもりくる月の爽けきは暗き木蔭にはゆる也見	
 zkt-shugyokushu-0028	28			秋の月汗行くよはの哀れさを何に喩へて人に語らむ	
 zkt-shugyokushu-0029	29			宿宿ああ主もなけれど月のみぞ澄も變らぬ廣澤の池	
-zkt-shugyokushu-0030	30			〓見兒士のねの絕ぬ烟も心してたて	
+zkt-shugyokushu-0030	30			淸見潟士のねの絕ぬ烟も心してたて	
 zkt-shugyokushu-0031	31	雪十首		今朝見れば庭もはだれに雪降て冬めきに見賤の山里	
 zkt-shugyokushu-0032	32			雪深み人も問來ぬ先に來て道ふみ初めつみ山べの里	
 zkt-shugyokushu-0033	33			雪ふれば其とも見えず稻荷山孰くなるらむ杉の村立	
@@ -40,11 +40,11 @@ zkt-shugyokushu-0039	39			o。天の戶はまだ明ぬ間に孰くより降出�
 zkt-shugyokushu-0040	40			xo新玉の年は我が身に積れども消え行く物は庭の白雪	
 zkt-shugyokushu-0041	41	戀十首		なるる我我の各は谷ならで人のつらさのつらくも有哉	
 zkt-shugyokushu-0042	42			60君を我戀初しより名に愛て坂逢山は行かぬ日ぞなき	
-zkt-shugyokushu-0043	43			夢にだに逢見む〓とを祈るかなよるの衣を返す〳〵も	
+zkt-shugyokushu-0043	43			夢にだに逢見むことを祈るかなよるの衣を返す〳〵も	
 zkt-shugyokushu-0044	44			な。厭ふとも思初めてし紅のやしほの色は如何かへさむ	
 zkt-shugyokushu-0045	45			笹蟹のいとほしとだに聞えねば蜘手に物を思かひなし	
 zkt-shugyokushu-0046	46			濡衣をきると聞く社嬉しけれ變らぬ袖を厭つらさに	
 zkt-shugyokushu-0047	47			強ちち何何ふらむ前の世の報にてこそ戀しかるらめ	
-zkt-shugyokushu-0048	48			一命こそ戀する人の限なれ逢ふてふ〓とを何と知らねば	
+zkt-shugyokushu-0048	48			一命こそ戀する人の限なれ逢ふてふことを何と知らねば	
 zkt-shugyokushu-0049	49			つれなさを恨もはてじ逢初て後は思の增りもぞする	
 zkt-shugyokushu-0050	50			同じ世にあるかひもなき身なれども命計は哀なる哉	
