@@ -45,6 +45,6 @@ zkt-shugyokushu-0944	944			吹きそめし神代もいかに住吉の松の嵐�
 zkt-shugyokushu-0945	945			武隈の松に心を並べてぞみきとは人に語るべらなる	
 zkt-shugyokushu-0946	946			んゑに書きて今唐土の人に見せむ霞渡れるこやの松原	
 zkt-shugyokushu-0947	947			我身こそ鳴尾に立てる一松よくも惡しくも又類なし	
-zkt-shugyokushu-0948	948			あ哉ぬ哉明くれunh見れど玉櫛箇二見の浦の松の村立	
+zkt-shugyokushu-0948	948			あ哉ぬ哉明くれ見れど玉櫛箇二見の浦の松の村立	
 zkt-shugyokushu-0949	949			一はやはれよ松の奥こそゆかしけれ霧立渡る天の橋立	
-zkt-shugyokushu-0950	950			一類の子も千代へのPREしと思らむ蔭に隱るゝ松が浦島	
+zkt-shugyokushu-0950	950			一類の子も千代へのしと思らむ蔭に隱るゝ松が浦島	

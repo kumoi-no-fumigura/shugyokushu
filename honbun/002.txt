@@ -12,7 +12,7 @@ zkt-shugyokushu-0061	61	祝十首		た磯の上ふりにし人に言問はむ君
 zkt-shugyokushu-0062	62			君が代を何に譬へむたづのゐる濱の眞砂も數ならぬ哉	
 zkt-shugyokushu-0063	63			たまさかに花咲桃の君が代になるてふことは千度百度	
 zkt-shugyokushu-0064	64			在住吉の松の千年と君が代と孰れ久しき神に間はヾや	
-zkt-shugyokushu-0065	65			cmか山山嶺嶺りいづる月影は君が齡を照すなりけり	
+zkt-shugyokushu-0065	65			かめ山も嶺よりいづる月影は君が齡を照すなりけり	
 zkt-shugyokushu-0066	66			三濁るらむ川瀬の水も君が代にすむべき數の限なき哉	
 zkt-shugyokushu-0067	67			三いつしかと春の初めに爲の君が千年をもゝ色となく	
 zkt-shugyokushu-0068	68			君君代代は限なしとて有りぬべし例へていへば尙愚也	
@@ -22,14 +22,14 @@ zkt-shugyokushu-0071	71	述懷十首		短徒らに明し暮して高砂のまつ
 zkt-shugyokushu-0072	72			後世のことをしぞ思ふ數ならず鳴海の浦の波の立居に	
 zkt-shugyokushu-0073	73			ししゝゝ果はいかにか成べきと思續けてね社泣るれ	
 zkt-shugyokushu-0074	74			何事も思ひもわかで世中を明ぬ暮ぬとすごしつる哉	
-zkt-shugyokushu-0075	75			coおしなべて浮世の中を恨むかは我身一つの歎也けり	
+zkt-shugyokushu-0075	75			おしなべて浮世の中を恨むかは我身一つの歎也けり	
 zkt-shugyokushu-0076	76			一程もなき露の世にだに住佗ぬ消なむ後の身をいかにせむ	
 zkt-shugyokushu-0077	77			ニいいにせむ過る月日は止られば思でもなく年の經のべき	
 zkt-shugyokushu-0078	78			三世の中を心高くは思べども人とひとしきとのなき哉	
 zkt-shugyokushu-0079	79			數ならぬ我身の程を知のれば人をもえ社恨ざりけれ	
 zkt-shugyokushu-0080	80			四入日さす西に心をかへる身は暮行く年も惜からぬ哉	
 zkt-shugyokushu-0081	81	無常十首		露むすぶ蓬が原を見渡して思ひとくこそ哀なりけれ	
-zkt-shugyokushu-0082	82			45儚儚て過る此世を夢ぞとはさめて後こそ思ひ合せめ	
+zkt-shugyokushu-0082	82			儚くて過る此世を夢ぞとはさめて後こそ思ひ合せめ	
 zkt-shugyokushu-0083	83			今日知らぬ憂世の中の例には何か我身の成むとす覽	
 zkt-shugyokushu-0084	84			加世中は河瀨に見ゆる泡の消えみ消えずみ過る儚なさ	
 zkt-shugyokushu-0085	85			∞、計計は夢現とてかはれども儚きとは違はざりけり	
